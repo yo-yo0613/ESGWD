@@ -141,9 +141,9 @@ export default function Footer({ onNavigate }: FooterProps) {
 
         {/* Quick Links */}
         <div>
-          <h4 className="text-white font-semibold text-base mb-6 tracking-wide relative after:content-[''] after:absolute after:bottom-[-8px] after:left-0 after:w-8 after:h-0.5 after:bg-brand-amber">
+          <h3 className="text-white font-semibold text-base mb-6 tracking-wide relative after:content-[''] after:absolute after:bottom-[-8px] after:left-0 after:w-8 after:h-0.5 after:bg-brand-amber">
             {t('footer.links.title')}
-          </h4>
+          </h3>
           <ul className="space-y-3 text-sm">
             {quickLinks.map((link) => (
               <li key={link.id}>
@@ -160,9 +160,9 @@ export default function Footer({ onNavigate }: FooterProps) {
 
         {/* Contact Info */}
         <div className="space-y-4">
-          <h4 className="text-white font-semibold text-base mb-6 tracking-wide relative after:content-[''] after:absolute after:bottom-[-8px] after:left-0 after:w-8 after:h-0.5 after:bg-brand-amber">
+          <h3 className="text-white font-semibold text-base mb-6 tracking-wide relative after:content-[''] after:absolute after:bottom-[-8px] after:left-0 after:w-8 after:h-0.5 after:bg-brand-amber">
             {t('footer.contact.title')}
-          </h4>
+          </h3>
           <ul className="space-y-3 text-sm font-light">
             <li className="flex items-start space-x-3">
               <MapPin className="w-4 h-4 text-brand-amber shrink-0 mt-1" />
@@ -181,9 +181,9 @@ export default function Footer({ onNavigate }: FooterProps) {
 
         {/* Newsletter / Certification */}
         <div className="space-y-4">
-          <h4 className="text-white font-semibold text-base mb-6 tracking-wide relative after:content-[''] after:absolute after:bottom-[-8px] after:left-0 after:w-8 after:h-0.5 after:bg-brand-amber">
+          <h3 className="text-white font-semibold text-base mb-6 tracking-wide relative after:content-[''] after:absolute after:bottom-[-8px] after:left-0 after:w-8 after:h-0.5 after:bg-brand-amber">
             {t('footer.cert.title')}
-          </h4>
+          </h3>
           <p className="text-sm text-slate-400 leading-relaxed font-light">
             {t('footer.cert.desc')}
           </p>

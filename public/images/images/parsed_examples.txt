@@ -1,0 +1,210 @@
+
+--- sec_7.1_p10_pdf21.png ==================== ---
+[134] ·精遥乾例·
+[240] 轮例 1
+[279] How many non-isomorphic trees are there with five vertices.
+[597] 轮例 2 
+[638] Please determine the following statement is True or False: "There is a tree with
+[768] 假設过檬的tree T=(V,E)存在，因為deg(v)=2|E|且 tree满足E|=|И-1
+[1000] 不满足Zdeg(v)=2IE=2(IVI-1)，產生矛盾，因此道的 tree亚不存在
+
+--- sec_7.1_p11_pdf22.png ==================== ---
+[137] 例 3
+[176] Let G = (V, E) be a graph with no cycles and let (di, d, ... dp) be the degree
+[531] 因為G為不含cycle的连通圖，所以G為一個tree
+[648] (b)因為G为含k个trees 的forest，所以[E|=[И-k
+[770] 例 4
+[810] Let T be a tree with 41 vertices. The removal of a certain edge from T yields two
+[849] disjoint trees T and T2. Given that the number of vertices in T equals the number of
+[887] edges in T2, then what is the sum of the number of edges in Ti and the number of
+[927] vertices in T??
+[1085] 因為T,Ti,T2皆為tree，所以
+
+--- sec_7.1_p12_pdf23.png ==================== ---
+[213] 例 5
+[255] Let T = (V, E) be a tree with V= {vi, V2, .., Vnj, for n ≥ 2. Prove that the number of
+[303] pendant vertices in Tis equal to 2 + Z(deg(v;)-2) .
+
+--- sec_7.2_p25_pdf36.png ==================== ---
+[131] ·精遥乾例·
+[236] 乾例 1
+[279] Answer the following questions for the tree shown in the following. Suppose that
+[319] vertex a is the root of the tree.
+[668] (a) Which vertices are the leaves?
+[745] (c) Which vertices are the descendants of c?
+[782] (d) Which vertices are the siblings of s?
+[862] (f) What is the height of the tree?
+[900] (g) Is the tree balanced?
+[1215] (g)不為 balanced tree
+
+--- sec_7.2_p26_pdf37.png ==================== ---
+[166] 例 2
+[249] using extension cords each of which has four outlets. How many extension cords are
+[369] 建一個m-ary tree，其中internal node表示一條延長線，leave表示PC，则m=4,
+[607] 例 3 
+[648] Every full binary tree with 50 leaves has how many vertices?
+[967] 例4
+[1007] Show that if T is a binary tree of height h and order p (that is, the number of vertices
+
+--- sec_7.2_p27_pdf38.png ==================== ---
+[211] 假設T=(V,E)為一个具heightk的binarytree
+[250] 将T的root去掉形成二個subtreesTi=(Vi,Ei),T2=(V2,E2)
+[287] 则Ti,T2仍為binarytree，假設Ti,T2的height分别為hi,h2
+[526] 乾例 5
+[568] Suppose that a full 4-ary tree has 27 internal vertices.
+[606] (a) How many leaves does it have?
+[878] (b)假設h表示道個tree的高度，则h≥[log41=[1og482=4，所以最小的高度為4
+[919] (c)當当追個tree為左敏或右敏時具有最大的高度，此時的高度為27
+[1001] 乾例 6
+[1081] send any letters. How many people have seen this letter (including the first person, if
+[1160] people who read it but didn't send it out)? How many people sent out the letter?
+
+--- sec_7.2_p28_pdf39.png ==================== ---
+[168] chainletter可以表示成一个4-arytree，internalnode表示有送出信的人，leaves表示
+[246] 表示internalnode個数，n表示tree的點数，则n為看过信的人数
+[560] 例 7
+[602] A full m-ary tree of height h has at least x leaves and at most y leaves. What are x
+[882] 例 8
+[964] a two-pan scale, we must find the counterfeit coin and determine whether it is light
+[1085] 假設9個板分别编號1,2，...,9，下圖的decisiontree可找出的铜板且决定该铜
+[1200] 因為tree的高度為3，所以可以在三次找出壤的鲷板且决定它是较重或者较輕
+
+--- sec_7.2_p29_pdf40.png ==================== ---
+
+--- sec_7.3_p38_pdf49.png ==================== ---
+[127] ·精遥乾例·
+[233] 例 1
+[275] How many spanning trees does the following graph have?
+[706] 根據Matrix-tree theorem, spanning tree 个数为 8
+[792] 例 2
+[831] How many spanning trees of K4,4 has?
+
+--- sec_7.3_p39_pdf50.png ==================== ---
+[167] 根Matrix-Tree定理，K4,4的spanningtree個数為下列矩阵M=[mi]的各项餘因子
+
+--- sec_7.3_p40_pdf51.png ==================== ---
+[221] = 4°，所以K4,4 的 spanning tree 个数为 46
+[404] 轮例3
+[444] Let N(G) be the number of different spanning trees of G. Use the formula N(G) =
+
+--- sec_7.3_p41_pdf52.png ==================== ---
+[381] 乾例4
+[420] Let G = (V, E) be the undirected connected ladder graph shown in the following
+[461] figure. For n ≥ O, let an be the number of spanning trees of G, whereas bn is the
+[499] number of spanning trees that contain the edge (xi, yi).
+[538] (a) Find a equation that expresses an in terms of an-1 and bn.
+[577] (b) Find another equation that expresses bn in terms of an-1 and bn-1.
+[891] (a)将G的所有spanningtree分成二堆，第一堆為包含遗(xi,yi)，根據bn的定羲，包
+[929] 含(x1，Ji}的 spanning tree个敷为bn，第二堆為不含遗{x1，Ji)，此時的spanning
+[968] tree必含(x1,x2}及(yi,y2)这二个遗，将x1,J去掉剩下的n一1偕的laddergraph
+[1008] 的 spanning tree加上{x1,x2)及(y1,y2}便形成G的 spanning tree，所以不含遗(x1,
+[1046] yi的 spanning tree個敷相當 n－1偕的ladder graph 的 spanning tree 个数，它的
+[1125] (b)将G中包含(x1,yi的spanningtree分成4种情况讨
+[1164] (1)若不含(x1,x2)及(y1,y2)：此時不可能形成spanningtree
+
+--- sec_7.3_p42_pdf53.png ==================== ---
+[137] graph的 spanning tree，这种 spanning tree个数為an-1
+[175] (3)若包含(y1,y2)但不含(x1,x2) ：同(2)的讨,spanning tree 个数为 an-1
+[216] (4)若包含(x1,x2)且包含(y1,y2)：此時(x2,y2)必不可在spanningtree中，将(x2,
+[293] graph且包含最左遗的那个遗的 spanning tree，它的 spanning tree個数為bn-1
+
+--- sec_7.4_p50_pdf61.png ==================== ---
+[124] 精遥乾例
+[228] 靶例 1
+[271] Consider the weighted graph G show below. Which of the following shows the list
+[309] of edges selected by the Kruskal's algorithm?
+[817] 利用Kruskal's algorithm找出的minimum spanning tree 如下：
+
+--- sec_7.4_p51_pdf62.png ==================== ---
+[131] 乾例 2
+[170] Determine a minimum spanning tree for the following graph
+[484] 利用Kruskal's algorithm 得到的一個minimum spanning tree 如下：
+[802] 乾例 3
+[839] Determine the minimum spanning tree of the following graph by the Prim's
+
+--- sec_7.4_p52_pdf63.png ==================== ---
+[156] 假設起點為3，则利用Prim'salgorithm找出的minimum spanningtree如下：
+[514] 乾例4
+[553] Consider the weighted graph G shown below, where wt(ei) < wt(e2) < ... < wt(en1) <
+[592] wt(e2). Which of the following shows the list of edges in the order selected by the
+
+--- sec_7.4_p53_pdf64.png ==================== ---
+[646] 乾例 5
+[685] Consider again the weighted graph G shown below, where wt(ei) < wt(e2) < ... <
+[722] wt(en) < wt(ei2). Which of the following shows the list of edges in the order selected
+
+--- sec_7.4_p54_pdf65.png ==================== ---
+[601] 乾例 6
+[680] (a) Find a minimal spanning tree in the following figure.
+[719] (b) Is the minimal spanning tree in part (a) unique?
+
+--- sec_7.4_p55_pdf66.png ==================== ---
+[155] (a)下圖為一个minimal spanning tree
+[503] (b) minimal spanning tree 不唯一，例如下圖為另一个minimal spanning tree
+[897] 乾例 7
+[938] Let G = (V, E) be a connected, weighted graph and let v be a vertex in G. Suppose
+[976] that the weights of the edges incident on v are distinct. Let e be the edge of
+[1015] minimum weight incident on v. Prove e must be contained in every minimum
+[1057] spanning tree.
+
+--- sec_7.4_p56_pdf67.png ==================== ---
+[146] 利用矛盾證法，若存在一個minimum spanning tree T不含e，假設 e={v,x)，将e
+[224] 加入e 再去掉f形成 T，则 T'仍為 G的 spanning tree，因為 wi(e)<wt()， T的
+[265] weight比T的weight小，追舆T為minimum spanningtree産生矛盾，所以G的任
+[304] 何minimum spanning tree必含 e
+
+--- sec_7.5_p65_pdf76.png ==================== ---
+[131] ·精遥乾例·
+[241] 例 1
+[280] Which of the following codes are uniquely decipherable?
+[556] 当为prefix code時可唯一解碼，(a),(b),(c),(d)皆為prefix codes
+[638] 例 2
+[679] Given the following symbols with their frequencies, determine the Huffman code
+
+--- sec_7.5_p66_pdf77.png ==================== ---
+[162] 建樽出来的Huffmantree如下：
+[473] 得到Huffmancodes如下：
+[593] 轮例 3
+[673] they are encoded using Huffman coding scheme? And, what is the average number
+[713] of bits required to encode a symbol? Express how you get the answers.
+[833] 利用Huffmancoding建出來的optimaltree如下：
+
+--- sec_7.5_p67_pdf78.png ==================== ---
+[125] 得code為A:01,B:00,C:1101,D:1100,E:10,F:111，它的average bits为
+[247] 乾例4
+[287] Suppose the symbols to be coded by Huffman coding are the characters in the word
+[365] (a) show the coding tree.
+[403] (b) compute the total of bits needed to encode the string.
+[523] 出的 coding tree 如下：
+
+--- sec_7.6_p77_pdf88.png ==================== ---
+[152] 精遥乾例。
+[262] 乾例 1
+[502] 乾例 2
+[544] Is there a unique binary tree with 6 vertices whose preorder vertex listing is
+[665] 当已知preordervertex listing及inorder vertexlisting時，binary tree唯一，如下所示：
+[982] 乾例 3
+[1020] (a) If the inorder and preorder results of a binary tree T are BAEDGF and ABDEFG,
+[1059] respectively, please determine the binary tree T where (A, B, D, E, F, G) are tree
+[1137] (b) Meanwhile, list the postorder of the binary tree T.
+
+--- sec_7.6_p78_pdf89.png ==================== ---
+[183] (a)inorder為BAEDGF且preorder為ABDEFG的binary tree如下：
+[537] 例 4
+[578] Draw the equation (A + B) * D + E / (F + A * D) + C as a binary tree, then write
+[617] down its postfix and prefix representations.
+[698] 它的binary tree 如下：
+[1088] prefix representation 為+ + * + A BD / E + F* A D C
+
+--- sec_7.6_p79_pdf90.png ==================== ---
+[128] 乾例 5
+[166] Given a binary rooted tree with n nodes such that its postorder traversal sequence is
+[205] the same as its inorder traversal sequence, prove that the tree satisfy above property
+[283] (i.e. Such chain satisfies above property and any other rooted binary tree violates
+[914] 乾例 6
+[953] The full binary tree T = (V, E) has V = (a, b, c, d, e, f, g, h, i, j, k). The postorder
+[1030] height of T is 3; (b) the height of the left subtree of T is 3. Answer (a) and (b) by
+[1072] drawing two trees.
+
+--- sec_7.6_p80_pdf91.png ==================== ---
+[346] (b)如下圖T的left subtree具有height=3

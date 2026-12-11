@@ -1,0 +1,617 @@
+
+==================== sec_7.1_p10_pdf21.png ====================
+[37] 7-10第七章樹
+[134] ·精遥乾例·
+[240] 轮例 1
+[279] How many non-isomorphic trees are there with five vertices.
+[281] (95,96清大通訓)
+[362] 5個點的非同的樹有下列3種
+[597] 轮例 2 
+[638] Please determine the following statement is True or False: "There is a tree with
+[679] degrees 3, 2, 2, 2, 1, 1, 1, 1, 1."
+[679] (86交大资讯)(96中原资工)(97元智生医)
+[768] 假設过檬的tree T=(V,E)存在，因為deg(v)=2|E|且 tree满足E|=|И-1
+[801] VEV
+[843] 所以deg(v)= 2|E=2(IVI-1)
+[877] VEV
+[922] 因deg(v)=3+2+2+2+1+1+1+1+1=14且2(IИ-1)=2×8=16
+[955] VEV
+[1000] 不满足Zdeg(v)=2IE=2(IVI-1)，產生矛盾，因此道的 tree亚不存在
+[1034] VEV
+
+==================== sec_7.1_p11_pdf22.png ====================
+[36] 7-1樹的介貂7-11
+[137] 例 3
+[176] Let G = (V, E) be a graph with no cycles and let (di, d, ... dp) be the degree
+[218] sequence of G.
+[256] (a) If G is connected, compute di + d + ... + dp.
+[293] (b) If G has exactly k connected components, compute d, + d2 + ... + dp
+[329] (85台大资工)
+[425] (a)根题意,IV=p，因为deg(v)=2|E|
+[495] =di +d2+...+d,=2E
+[531] 因為G為不含cycle的连通圖，所以G為一個tree
+[573] =→E|=И-1=p-1
+[610] = d + d2 + ... + dp= 2|E| = 2(p - 1)
+[648] (b)因為G为含k个trees 的forest，所以[E|=[И-k
+[689] (- d)=(-== +  + + 
+[770] 例 4
+[810] Let T be a tree with 41 vertices. The removal of a certain edge from T yields two
+[849] disjoint trees T and T2. Given that the number of vertices in T equals the number of
+[887] edges in T2, then what is the sum of the number of edges in Ti and the number of
+[927] vertices in T??
+[921] (88政大资科)
+[1007] 假設 T=(V,E), Ti=(Vi,Ei), T2=(V2,E2)
+[1045] 根题意，V=41=Vil+V2l,V=E2,=[E+E2|+1，欲求Ei+V2
+[1085] 因為T,Ti,T2皆為tree，所以
+[1129] [E|=|V|-1=40
+[1162] IE |=|V|-1
+[1194] [ E, |=|V I -1
+
+==================== sec_7.1_p12_pdf23.png ====================
+[39] 7-12第七章樹
+[133] =→ 40 = [E| =[Eil + [E2l + 1 = [Eil + [V2l - 1 + 1 = [Eil + [V2]
+[213] 例 5
+[255] Let T = (V, E) be a tree with V= {vi, V2, .., Vnj, for n ≥ 2. Prove that the number of
+[303] pendant vertices in Tis equal to 2 + Z(deg(v;)-2) .
+[333] deg(v,)≥3
+[373] (93中山應数)(94國北師资科)(94政大资科)
+[453] 假設x;表示degree為i的點数，1≤i≤n-1
+[492] 则 xi + X2 +... + X-1 =[V=[E| +1
+[533] =→[E| = X1 + X2 + ... + Xn-1 -1
+[572] = 2|E| = 2(x1 + X2 + ... + Xn-1 -1)
+[617] 因为2|E=Zdeg(v)
+[646] VEV
+[684] I-"x(I - u) + ... + xZ + Ix = (I- I-"x+ ... + 2x + Ix) ≤
+[725] I-ux(I - u) + . + 2xZ + Ix =7 - I-"xZ + ... + x + IxZ <
+[766] 则T的pendant個数為
+[815] Xj =2+xs +2x4 +3xs +..+(n -3)xn-1 =2+ Z(deg(v,)-2)
+[845] deg(v,)≥3
+
+==================== sec_7.2_p25_pdf36.png ====================
+[35] 7-2有根7-25
+[131] ·精遥乾例·
+[236] 乾例 1
+[279] Answer the following questions for the tree shown in the following. Suppose that
+[319] vertex a is the root of the tree.
+[668] (a) Which vertices are the leaves?
+[707] (b) Which vertex is the parent of g?
+[745] (c) Which vertices are the descendants of c?
+[782] (d) Which vertices are the siblings of s?
+[822] (e) What is the level number of vertex f?
+[862] (f) What is the height of the tree?
+[900] (g) Is the tree balanced?
+[897] (85中正资工)(96交大生资)
+[982] (a) leaves 为 k, p, h, q, s, t,f
+[1020] (b) d 为 g 的 parent
+[1059] (c) c 的 descendant 有 e,f,j,q, s, t
+[1098] (d)s的 sibling為q,t
+[1138] (e)于的level为2
+[1177] (f) height 为 4
+[1215] (g)不為 balanced tree
+
+==================== sec_7.2_p26_pdf37.png ====================
+[32] 7-26第七章樹
+[166] 例 2
+[209] In a classroom, there are 502 PCs to be connected to a single electric outlets by
+[249] using extension cords each of which has four outlets. How many extension cords are
+[289] needed?
+[289] (96元智资工)
+[369] 建一個m-ary tree，其中internal node表示一條延長線，leave表示PC，则m=4,
+[416] [-1
+[415] 502 -1
+[426] leave个数l=502,internal node个数为i≥
+[429] :167
+[448] m-1
+[446] 4-1
+[486] 根據题意，上只有一個插孔，此時樹根亦算一條延長線，所以需要的延长線個敷
+[522] 為167
+[607] 例 3 
+[648] Every full binary tree with 50 leaves has how many vertices?
+[647] (96台大電機)
+[730] 假設n表示點数，i表示internalnode個数，l表示leaf個数
+[770] 则n=2i+1且n=+i
+[810] =2i+1=[+i
+[849] →i= [ -1 = 50-1 = 49
+[888] = n = l + i= 50 + 49 = 99
+[967] 例4
+[1007] Show that if T is a binary tree of height h and order p (that is, the number of vertices
+[1045] of T). Then h + 1 ≤p≤2h+1 - 1. 
+[1046] (88台科大资工)(93清大资應)(96彰師资工)
+[1127] 因為T的height為h，所以T包含h+1個leveis
+[1168] 因為每個level至少包含一個點，所以p≥h+1
+[1204] 欲證p≤2h+1-1，對h作强数歸纳證明
+
+==================== sec_7.2_p27_pdf38.png ====================
+[38] 7-2  有根樹 7-27
+[132] h=0時,p=1≤2l-1成立
+[173] 假設h<k時命题成立，接著考h=k
+[211] 假設T=(V,E)為一个具heightk的binarytree
+[250] 将T的root去掉形成二個subtreesTi=(Vi,Ei),T2=(V2,E2)
+[287] 则Ti,T2仍為binarytree，假設Ti,T2的height分别為hi,h2
+[328] 则hi<k且h²<k
+[365] 根数享纳假設，1V≤2h+1-1且V2h+1-1
+[403] = p=IV|=IV/ I+|V2 I+1≤(2h+ -1)+(2h+1 -1)+1 ≤(2* - 1) + (2k - 1) + 1 = 2k+1 - 1
+[445] 所以h=k亦成立，完成證明
+[526] 乾例 5
+[568] Suppose that a full 4-ary tree has 27 internal vertices.
+[606] (a) How many leaves does it have?
+[644] (b) What is the smallest height it could possibly have?
+[685] (c) What is the largest height it could possibly have?
+[682] (92政大资科)
+[765] (a）假設n表示點数，i表示intermalnode个個数，l表示leaves个数
+[805] 刚n=4i+1=4×27+1=109
+[845] =l=n-i=109-27=82
+[878] (b)假設h表示道個tree的高度，则h≥[log41=[1og482=4，所以最小的高度為4
+[919] (c)當当追個tree為左敏或右敏時具有最大的高度，此時的高度為27
+[1001] 乾例 6
+[1043] A chain letter: Each people send to 4 people. Some people do this, but others do not
+[1081] send any letters. How many people have seen this letter (including the first person, if
+[1122] no one receives more than one letter and if the chain letter ends after there have 100
+[1160] people who read it but didn't send it out)? How many people sent out the letter?
+[1197] (98辅大電子)
+
+==================== sec_7.2_p28_pdf39.png ====================
+[37] 7-28第七章樹
+[127] 解r
+[168] chainletter可以表示成一个4-arytree，internalnode表示有送出信的人，leaves表示
+[206] 没有送出信的人，因為有100個人没有送出信，所以leaves個数為l=100，假設i
+[246] 表示internalnode個数，n表示tree的點数，则n為看过信的人数
+[285] 因為每個internalnode恰含4個sons，所以n=4i+1
+[323] 因为n=l+i
+[365] =→4i+1=[+i
+[404] →3i= [ - 1 =100 - 1 = 99
+[442] →i=33，所以有33個人送出信
+[479] 另外，n=1+i=100+33=133，所以有133個人看过信
+[560] 例 7
+[602] A full m-ary tree of height h has at least x leaves and at most y leaves. What are x
+[640] and y?
+[639] (96清大资鹰)
+[723] 当每个level的點数為m時具有小的leaves数，此時level0的leaves数為0,levelh
+[761] 的leaves数為m，其他level的leaves数為m-1，所以x=(h-1)(m-1)+m，另外,
+[801] 当所有leaves具相同level時具最大的leaves数，所以y=.m
+[882] 例 8
+[922] There are 9 coins, one of which is known to be heavier or lighter than the rest. Using
+[964] a two-pan scale, we must find the counterfeit coin and determine whether it is light
+[1004] or heavy in no more than 3 tests.
+[1003] (89暨南资管)
+[1085] 假設9個板分别编號1,2，...,9，下圖的decisiontree可找出的铜板且决定该铜
+[1126] 板比较重或者比较輕，其中每個决定若往左遵走表示天平左端比较重，往右遗走
+[1162] 表示天平右端比较重，往中間走表示二端一檬重，圖中標示"X"表示走不到的情况，
+[1200] 因為tree的高度為3，所以可以在三次找出壤的鲷板且决定它是较重或者较輕
+
+==================== sec_7.2_p29_pdf40.png ====================
+[51] 7-2有根樹7-29
+[160] 表示天平左端放筒板1，
+[172] 123 vs 789
+[186] 2,3，右端放简板7,8,9
+[237] 123vs456
+[239] 4 vs 6
+[238] 456vs789
+[304] 1 vs 3
+[306] 1 vs 3
+[307] 4 vs 5
+[308] 7 vs 9
+[308] 4 vs 5
+[308] 4 vs 5
+[304] 7 vs 9
+[380] 46X5X5X64
+[381] 123987
+[378] 321789
+[404] 重輕輕重重輕
+[406] 重重重輕輕輕
+[404] 輕輕輕重重重
+[435] 表示第1個筒板
+[438] 表示不可能疆生
+[463] 是壤的且比较重
+[463] 的情形
+
+==================== sec_7.3_p38_pdf49.png ====================
+[31] 7-38第七章樹
+[127] ·精遥乾例·
+[233] 例 1
+[275] How many spanning trees does the following graph have?
+[475] (92暨大资管)(93交大资)
+[560] -1
+[562] -1
+[564] -1
+[581] -1
+[593] -1
+[609] M=
+[610] M的第(1,1)-项cofactor為det
+[613] -1
+[613] =8
+[626] -1
+[626] -1
+[645] -1
+[706] 根據Matrix-tree theorem, spanning tree 个数为 8
+[792] 例 2
+[831] How many spanning trees of K4,4 has?
+[1093] (94台科大资管)
+
+==================== sec_7.3_p39_pdf50.png ====================
+[33] 7-3生成樹7-39
+[167] 根Matrix-Tree定理，K4,4的spanningtree個数為下列矩阵M=[mi]的各项餘因子
+[207] -1
+[207] -1
+[207] -1
+[207] -17
+[241] -1
+[241] -1
+[275] -1
+[275] -1
+[275] -1
+[307] -1
+[307] -1
+[305] -1
+[323] M =
+[339] -1
+[341] -1
+[341] -1
+[371] -1
+[372] -1
+[372] -1
+[375] -1
+[403] -1
+[404] -1
+[435] [-1
+[436] -1
+[436] -1
+[438] -1
+[478] -1
+[474] -1
+[510] -1
+[510] -1
+[511] -1
+[509] -1
+[542] -1
+[542] -1
+[543] -1
+[541] -1
+[575] 取 cof(mu)= det
+[575] -1
+[577] -1
+[572] 将前6列加到第7列得
+[608] -1
+[608] -1
+[639] -1
+[640] -1
+[642] -1
+[672] [-1
+[712] -1
+[713] -1
+[712] -1
+[744] -1
+[744] -1
+[744] -1
+[776] -1
+[777] -1
+[777] -1
+[774] -1
+[809] -1
+[811] cof(m) = det
+[812] -1
+[812] -1
+[807] 蒋第4,5,6行减去第7行得
+[844] -1
+[873] -1
+[874] -1
+[875] -1
+[943] -1
+[976] -1
+[1007] -1
+[1041] -1
+[1043] -1
+[1045] cof(m) =det
+[1037] 對第7列展開得
+[1073] -1
+[1105] -1
+[1105] -1
+
+==================== sec_7.3_p40_pdf51.png ====================
+[31] 7-40第七章樹
+[226] cof(m
+[221] = 4°，所以K4,4 的 spanning tree 个数为 46
+[244] -1
+[276] -1
+[404] 轮例3
+[444] Let N(G) be the number of different spanning trees of G. Use the formula N(G) =
+[484] N(G - e) + N(G · e) to compute N(Ks)
+[840] +区+区+I
+[1181] 12
+[1180] 15
+
+==================== sec_7.3_p41_pdf52.png ====================
+[47] 7-3生成
+[47] 7-41
+[248] 14
+[249] 16
+[248] 20
+[299] 所以N(Ks)=0+16+5+8+11+8+12+15+16+14+20=125
+[381] 乾例4
+[420] Let G = (V, E) be the undirected connected ladder graph shown in the following
+[461] figure. For n ≥ O, let an be the number of spanning trees of G, whereas bn is the
+[499] number of spanning trees that contain the edge (xi, yi).
+[538] (a) Find a equation that expresses an in terms of an-1 and bn.
+[577] (b) Find another equation that expresses bn in terms of an-1 and bn-1.
+[615] (c) Use the results in part (a) and (b) to set up and solve a recurrence relation for an
+[666] X2
+[665] Xn
+[758] y3
+[756] Yn
+[807] (85成大電機)(86屏科大资管)
+[891] (a)将G的所有spanningtree分成二堆，第一堆為包含遗(xi,yi)，根據bn的定羲，包
+[929] 含(x1，Ji}的 spanning tree个敷为bn，第二堆為不含遗{x1，Ji)，此時的spanning
+[968] tree必含(x1,x2}及(yi,y2)这二个遗，将x1,J去掉剩下的n一1偕的laddergraph
+[1008] 的 spanning tree加上{x1,x2)及(y1,y2}便形成G的 spanning tree，所以不含遗(x1,
+[1046] yi的 spanning tree個敷相當 n－1偕的ladder graph 的 spanning tree 个数，它的
+[1083] 個敷為an-1，因此an=an-1+bn
+[1125] (b)将G中包含(x1,yi的spanningtree分成4种情况讨
+[1164] (1)若不含(x1,x2)及(y1,y2)：此時不可能形成spanningtree
+[1203] (2)若包含{(x1,x2)但不含(y1,J2)：此時相当於去掉xi,Ji剩下的n一1皆的ladder
+
+==================== sec_7.3_p42_pdf53.png ====================
+[46] 7-42第七章樹
+[137] graph的 spanning tree，这种 spanning tree个数為an-1
+[175] (3)若包含(y1,y2)但不含(x1,x2) ：同(2)的讨,spanning tree 个数为 an-1
+[216] (4)若包含(x1,x2)且包含(y1,y2)：此時(x2,y2)必不可在spanningtree中，将(x2,
+[256] J2)去掉将path(x2，X1,J1,y2)视為一個遗，此時相当於求n－1的ladder
+[293] graph且包含最左遗的那个遗的 spanning tree，它的 spanning tree個数為bn-1
+[331] 由以上讨论可得bn=2an-1+bn-1
+[374] (c)由(a),(b)得到迹係式
+[411] Ja, = an-I +b,
+[440] [b, =2an-I + bh-1'
+[434] ,n≥2
+[489] -p - I-"= (z-"p - I-up) + I-"p = [-uq + I-"p + [-up = "p 
+[530] =→an -4an-1 + an-2=0, n≥3
+[564] 另外，很容易可以求出ai=1,α2=4，得下列的迥係式
+[608] [an - 4an-1 +an-2 =0,n≥3
+[639] [a = 1,a2 = 4
+[682] 為了方便起见令ao=0不會影原迥關係式
+[721] 特徽方程式α-4α+1=0
+[759] →α=2±/3，令α=2+/3,α=2-3
+[819] [0=α=C)+C2
+[836] =an= Ci(αi)"+c2(α2)"代入遗界像件
+[852] [1==C +C2α2 [c2=
+[933] →an=
+
+==================== sec_7.4_p50_pdf61.png ====================
+[26] 7-50第七章樹
+[124] 精遥乾例
+[228] 靶例 1
+[271] Consider the weighted graph G show below. Which of the following shows the list
+[309] of edges selected by the Kruskal's algorithm?
+[372] 12
+[580] (a) (c, e)(f, h)(b, c)(d, J)(e, h)(a, d)(h, g)
+[619] (b) (c, e)(f, h)(b, c)(d, J)(e, h)(a, d)(f, g)
+[658] (c) (c, e)(f, h)(b, c)(d, J)(e, h)(e, J)(f, g)
+[697] (d) (a, d)(a, c)(b, c)(d, J)(f, h)(f, g)(e, h)
+[737] (e) (a, d)(d,J)(f, h)(e, h)(c, e)(b, c)(f, g)
+[739] (98台大電機)
+[769] 解(b)
+[817] 利用Kruskal's algorithm找出的minimum spanning tree 如下：
+[1089] 遗被選挥的次序为(c,e)(f, h)(b,c)(d,j)(e,h)(a,d)(f,g)
+
+==================== sec_7.4_p51_pdf62.png ====================
+[27] 7-4最小生成樹7-51
+[131] 乾例 2
+[170] Determine a minimum spanning tree for the following graph
+[399] (98清大资應)
+[445] 解r
+[484] 利用Kruskal's algorithm 得到的一個minimum spanning tree 如下：
+[802] 乾例 3
+[839] Determine the minimum spanning tree of the following graph by the Prim's
+[880] algorithm.
+[964] 10
+[1071] 18
+[1146] (98雲科大资工)
+
+==================== sec_7.4_p52_pdf63.png ====================
+[26] 7-52第七章樹
+[156] 假設起點為3，则利用Prim'salgorithm找出的minimum spanningtree如下：
+[357] 16
+[357] 18
+[514] 乾例4
+[553] Consider the weighted graph G shown below, where wt(ei) < wt(e2) < ... < wt(en1) <
+[592] wt(e2). Which of the following shows the list of edges in the order selected by the
+[631] Kruskal's algorithm?
+[757] e3
+[835] e10
+[854] e12
+[894] e5
+[949] e6
+[951] e11
+[1059] (a) e1, E2, E3, Es, E6, er; 
+[1060] (b) e1, E2, E4, Es, E6, e7;  (c) e1, E2, E3, Es, E6, es;
+[1099] (d) e1, E2, E3, E4, Es, E6;
+[1101] (e) e1, E2, E3, E4, E7, Eg.
+[1098] (93台科大電子)(97台大電機)
+
+==================== sec_7.4_p53_pdf64.png ====================
+[37] 7-4最小生成樹7-53
+[171] 如下圖所示,Kruskal'salgorithm依序遥的遗為e1,e2,e3,es,e6,e7
+[344] e4
+[373] e10
+[393] e12
+[646] 乾例 5
+[685] Consider again the weighted graph G shown below, where wt(ei) < wt(e2) < ... <
+[722] wt(en) < wt(ei2). Which of the following shows the list of edges in the order selected
+[762] by the Prim's algorithm, starting at vertex u?
+[923] e4
+[952] e10
+[976] 6a
+[974] e12
+[1014] e5
+[1069] e11
+[1152] (a) e6, E5, E7, E2, E1, E3; 
+[1152] (b)e6,e1l,e5,e7,eg,e2;
+[1151] (C) e6, E5, E9, E7, e2;
+[1189] (e) e11, E6, Es, E, eg, E2.
+[1190] (d) e1, 2, E3, E4, Es, E6;
+[1184] (93台科大電子)(97台大電機）
+
+==================== sec_7.4_p54_pdf65.png ====================
+[38] 7-54第七章树
+[166] 如下圖所示,Prim'salgorithm依序运的遗為e6,es,e7,e2,e1,e3
+[282] e3
+[358] e10
+[378] e12
+[601] 乾例 6
+[641] Please answer the following questions.
+[680] (a) Find a minimal spanning tree in the following figure.
+[719] (b) Is the minimal spanning tree in part (a) unique?
+[857] 10
+[1027] (97朝阳陽资工)
+
+==================== sec_7.4_p55_pdf66.png ====================
+[19] 7-4最小生成7-55
+[155] (a)下圖為一个minimal spanning tree
+[503] (b) minimal spanning tree 不唯一，例如下圖為另一个minimal spanning tree
+[897] 乾例 7
+[938] Let G = (V, E) be a connected, weighted graph and let v be a vertex in G. Suppose
+[976] that the weights of the edges incident on v are distinct. Let e be the edge of
+[1015] minimum weight incident on v. Prove e must be contained in every minimum
+[1057] spanning tree.
+[1048] (96長庚资管)
+
+==================== sec_7.4_p56_pdf67.png ====================
+[15] 7-56第七章樹
+[146] 利用矛盾證法，若存在一個minimum spanning tree T不含e，假設 e={v,x)，将e
+[186] 加入T形成一cycleC,其中C含二个舆v相连的遗e={v,x)及f={v,)，将T中
+[224] 加入e 再去掉f形成 T，则 T'仍為 G的 spanning tree，因為 wi(e)<wt()， T的
+[265] weight比T的weight小，追舆T為minimum spanningtree産生矛盾，所以G的任
+[304] 何minimum spanning tree必含 e
+
+==================== sec_7.5_p65_pdf76.png ====================
+[34] 7-5前置7-65
+[131] ·精遥乾例·
+[241] 例 1
+[280] Which of the following codes are uniquely decipherable?
+[319] (a) 10, 110, 1110, 0101
+[357] (b) 101,1001,10001,11011,11001, 00111
+[395] (c) 101,1101,0101, 001, 1001,11101,0110, 01001
+[436] (d)10, 110, 1110, 11110
+[474] (e) All of the above
+[472] (98台大電機)
+[510] 解° (e)
+[556] 当为prefix code時可唯一解碼，(a),(b),(c),(d)皆為prefix codes
+[638] 例 2
+[679] Given the following symbols with their frequencies, determine the Huffman code
+[713] Symbol Frequency
+[812] 12
+[951] Which of the following is incorrect?
+[989] (a) a = 10, (b) k= 1000, (c) r= 1001, (d) s = 101, (e) None of the above
+[1025] (98台大電機)
+
+==================== sec_7.5_p66_pdf77.png ====================
+[32] 7-66第七章樹
+[115] 解(a)
+[162] 建樽出来的Huffmantree如下：
+[204] 38
+[281] 15
+[280] 23
+[348] 12
+[473] 得到Huffmancodes如下：
+[513] a:01,d:00,e:11,k:1000,r:1001,s:101
+[593] 轮例 3
+[635] Given the following symbols with the given frequencies, what are the bit strings if
+[673] they are encoded using Huffman coding scheme? And, what is the average number
+[713] of bits required to encode a symbol? Express how you get the answers.
+[752] A: 0.24, B: 0.20, C: 0.10, D: 0.05, E: 0.25, F: 0.16.
+[753] (97中兴资工)
+[833] 利用Huffmancoding建出來的optimaltree如下：
+[951] 0.44
+[951] 0.56
+[1026] 0.31
+[1049] 0.24
+[1050] 0.20
+[1046] 0.25
+[1084] 0.15
+[1121] 0.16
+[1182] 0.05
+[1182] 0.10
+
+==================== sec_7.5_p67_pdf78.png ====================
+[28] 7-5前置7-67
+[125] 得code為A:01,B:00,C:1101,D:1100,E:10,F:111，它的average bits为
+[165] 0.24×2+0.20×2+0.10×4+0.05×4+0.25×2+0.16×3=2.46
+[247] 乾例4
+[287] Suppose the symbols to be coded by Huffman coding are the characters in the word
+[324] "HELLO". A simple list data structure is used.
+[365] (a) show the coding tree.
+[403] (b) compute the total of bits needed to encode the string.
+[399] (97嘉大资工)
+[484] (a)"HELLO"中H的频率为0.2,E的率为0.2,L的率为0.4,O的频率为0.2，
+[523] 出的 coding tree 如下：
+[635] 0.6
+[666] 0.4
+[686] (L)
+[699] 0.4
+[715] 0.2
+[734] (0)
+[773] 0.2
+[774] 0.2
+[794] (H)
+[794] (E)
+[836] 得编碼為H:110,E:111,L:0,O:10
+[874] (b)"HELLO"的编碼为"1101110010",bit数為10
+
+==================== sec_7.6_p77_pdf88.png ====================
+[51] 7-6樹的搜7-77
+[152] 精遥乾例。
+[262] 乾例 1
+[300] What is the value of the postfix expression 32 *2个53-8 4 / *-? (98 中原资工)
+[381] 32*2个53-84/*-→62153-84/*-→3653-84/*-→36284/*-
+[423] →3622*-→364=→32，所以它的值為32
+[502] 乾例 2
+[544] Is there a unique binary tree with 6 vertices whose preorder vertex listing is
+[582] ABCEFD and whose inorder vertex listing is ACFEBD.
+[577] (98交大资)
+[665] 当已知preordervertex listing及inorder vertexlisting時，binary tree唯一，如下所示：
+[982] 乾例 3
+[1020] (a) If the inorder and preorder results of a binary tree T are BAEDGF and ABDEFG,
+[1059] respectively, please determine the binary tree T where (A, B, D, E, F, G) are tree
+[1097] nodes.
+[1137] (b) Meanwhile, list the postorder of the binary tree T.
+[1130] (98雲科大资工)
+
+==================== sec_7.6_p78_pdf89.png ====================
+[53] 7-78第七章樹
+[183] (a)inorder為BAEDGF且preorder為ABDEFG的binary tree如下：
+[457] (b)T的post-order为BEGFDA
+[537] 例 4
+[578] Draw the equation (A + B) * D + E / (F + A * D) + C as a binary tree, then write
+[617] down its postfix and prefix representations.
+[623] (97嘉大资工)
+[698] 它的binary tree 如下：
+[1051] postfix representation  A B+ D * E F A D * +/+ C+
+[1088] prefix representation 為+ + * + A BD / E + F* A D C
+
+==================== sec_7.6_p79_pdf90.png ====================
+[22] 7-6樹的搜幕
+[21] 7-79
+[128] 乾例 5
+[166] Given a binary rooted tree with n nodes such that its postorder traversal sequence is
+[205] the same as its inorder traversal sequence, prove that the tree satisfy above property
+[244] must be a left-oriented chain consisting of only left child nodes.
+[283] (i.e. Such chain satisfies above property and any other rooted binary tree violates
+[322] above property.)
+[383] Vi
+[399] Aleft-orientedchain
+[431] V2
+[476] V3
+[619] (95中山電機)
+[713] 如圖的 left-oriented chain 具 inorder 及 postorder traversal sequence: Vn, Vn-1, ..., Vi
+[753] 另外，当它不為left-orientedchain時，假設r為root,x為r的right-child，则在inorder
+[793] traversal sequence中，r必定在x的前面，在postordertraversal sequence中，r必定在
+[831] x的俊面，因此不可能具有相同的inorder及postordertraversal sequence
+[914] 乾例 6
+[953] The full binary tree T = (V, E) has V = (a, b, c, d, e, f, g, h, i, j, k). The postorder
+[992] listing of V yields d, e, b, h, i, f, j, k, g, c, a. From this information draw T if (a) the
+[1030] height of T is 3; (b) the height of the left subtree of T is 3. Answer (a) and (b) by
+[1072] drawing two trees.
+[1063] (88淡江资工)
+
+==================== sec_7.6_p80_pdf91.png ====================
+[21] 7-80第七章樹
+[153] (a)如下圖T具有height=3
+[346] (b)如下圖T的left subtree具有height=3
