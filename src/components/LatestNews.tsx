@@ -128,7 +128,7 @@ export default function LatestNews() {
                       {/* Card Content */}
                       <div className="p-6 md:p-8 space-y-4">
                         {/* Date */}
-                        <div className="flex items-center space-x-2 text-xs text-slate-400">
+                        <div className="flex items-center space-x-2 text-xs text-slate-600">
                           <Calendar className="w-3.5 h-3.5" />
                           <time dateTime={item.date}>{item.date}</time>
                         </div>
@@ -152,7 +152,7 @@ export default function LatestNews() {
                     <div className="px-6 md:px-8 pb-6 md:pb-8 pt-2">
                       <button 
                         onClick={() => openArticle(item)}
-                        className="flex items-center space-x-1.5 text-xs font-bold text-brand-orange group-hover:text-brand-orange/80 transition-colors duration-300"
+                        className="flex items-center space-x-1.5 text-xs font-bold text-orange-700 group-hover:text-orange-800 transition-colors duration-300"
                       >
                         <span>{t('home.news.read')}</span>
                         <ChevronRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform duration-300" />
