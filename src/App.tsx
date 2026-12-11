@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect, lazy, Suspense } from 'react';
 import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
 import Navbar from './components/Navbar';
 import HeroSlider from './components/HeroSlider';
@@ -7,23 +7,23 @@ import LatestNews from './components/LatestNews';
 import BookCTA from './components/BookCTA';
 import DonationCTA from './components/DonationCTA';
 import Footer from './components/Footer';
-import AdminPanel from './components/AdminPanel';
 import { supabase } from './utils/supabaseClient';
 import FloatingContact from './components/FloatingContact';
 
-// Sub-pages Imports
-import AboutAssociation from './pages/AboutAssociation';
-import AboutBoard from './pages/AboutBoard';
-import AboutTeam from './pages/AboutTeam';
-import AboutDisclosures from './pages/AboutDisclosures';
-import FutureAcademy from './pages/FutureAcademy';
-import GoldenConstant from './pages/GoldenConstant';
-import GoodnessLiteracy from './pages/GoodnessLiteracy';
-import AnnualConcert from './pages/AnnualConcert';
-import PublicationsPage from './pages/PublicationsPage';
-import SocialSharePage from './pages/SocialSharePage';
-import ShopPage from './pages/ShopPage';
-import DonatePage from './pages/DonatePage';
+// Sub-pages & Admin Lazy Imports (Code Splitting for faster initial load)
+const AdminPanel = lazy(() => import('./components/AdminPanel'));
+const AboutAssociation = lazy(() => import('./pages/AboutAssociation'));
+const AboutBoard = lazy(() => import('./pages/AboutBoard'));
+const AboutTeam = lazy(() => import('./pages/AboutTeam'));
+const AboutDisclosures = lazy(() => import('./pages/AboutDisclosures'));
+const FutureAcademy = lazy(() => import('./pages/FutureAcademy'));
+const GoldenConstant = lazy(() => import('./pages/GoldenConstant'));
+const GoodnessLiteracy = lazy(() => import('./pages/GoodnessLiteracy'));
+const AnnualConcert = lazy(() => import('./pages/AnnualConcert'));
+const PublicationsPage = lazy(() => import('./pages/PublicationsPage'));
+const SocialSharePage = lazy(() => import('./pages/SocialSharePage'));
+const ShopPage = lazy(() => import('./pages/ShopPage'));
+const DonatePage = lazy(() => import('./pages/DonatePage'));
 
 function AnalyticsTracker() {
   const location = useLocation();
@@ -170,38 +170,40 @@ export default function App() {
   return (
     <Router>
       <AnalyticsTracker />
-      <Routes>
-        {/* Main Portal Landing Page */}
-        <Route path="/" element={<MainPortal />} />
-        
-        {/* 關於我們 */}
-        <Route path="/about/association" element={<AboutAssociation />} />
-        <Route path="/about/board" element={<AboutBoard />} />
-        <Route path="/about/team" element={<AboutTeam />} />
-        <Route path="/about/disclosures" element={<AboutDisclosures />} />
+      <Suspense fallback={<div className="min-h-screen bg-brand-navy-dark" />}>
+        <Routes>
+          {/* Main Portal Landing Page */}
+          <Route path="/" element={<MainPortal />} />
+          
+          {/* 關於我們 */}
+          <Route path="/about/association" element={<AboutAssociation />} />
+          <Route path="/about/board" element={<AboutBoard />} />
+          <Route path="/about/team" element={<AboutTeam />} />
+          <Route path="/about/disclosures" element={<AboutDisclosures />} />
 
-        {/* 服務專案 */}
-        <Route path="/projects/future-academy" element={<FutureAcademy />} />
-        <Route path="/projects/golden-constant" element={<GoldenConstant />} />
-        <Route path="/projects/goodness-literacy" element={<GoodnessLiteracy />} />
-        <Route path="/projects/concert" element={<AnnualConcert />} />
+          {/* 服務專案 */}
+          <Route path="/projects/future-academy" element={<FutureAcademy />} />
+          <Route path="/projects/golden-constant" element={<GoldenConstant />} />
+          <Route path="/projects/goodness-literacy" element={<GoodnessLiteracy />} />
+          <Route path="/projects/concert" element={<AnnualConcert />} />
 
-        {/* 出版品 */}
-        <Route path="/publications" element={<PublicationsPage />} />
+          {/* 出版品 */}
+          <Route path="/publications" element={<PublicationsPage />} />
 
-        {/* 社群分享 */}
-        <Route path="/social" element={<SocialSharePage />} />
+          {/* 社群分享 */}
+          <Route path="/social" element={<SocialSharePage />} />
 
-        {/* 商店與支持我們（隱藏） */}
-        <Route path="/shop" element={<ShopPage />} />
-        <Route path="/donate" element={<DonatePage />} />
+          {/* 商店與支持我們（隱藏） */}
+          <Route path="/shop" element={<ShopPage />} />
+          <Route path="/donate" element={<DonatePage />} />
 
-        {/* Admin Panel CMS Page */}
-        <Route path="/admin" element={<AdminPanel />} />
-        
-        {/* Fallback redirect */}
-        <Route path="*" element={<MainPortal />} />
-      </Routes>
+          {/* Admin Panel CMS Page */}
+          <Route path="/admin" element={<AdminPanel />} />
+          
+          {/* Fallback redirect */}
+          <Route path="*" element={<MainPortal />} />
+        </Routes>
+      </Suspense>
     </Router>
   );
 }

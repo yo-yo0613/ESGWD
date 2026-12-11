@@ -18,6 +18,14 @@ export const DEFAULT_CONFIGS: Record<string, any> = {
   book_cta: initialBookCta,
   donation_plans: initialDonationPlans,
   looker_studio_url: 'https://lookerstudio.google.com/embed/reporting/c14b43c6-31a4-4f81-9b16-43ad3750058b/page/1M',
+  social_links: {
+    facebook: 'https://www.facebook.com/esgwd',
+    instagram: 'https://www.instagram.com/esgwd_org/',
+    youtube: 'https://www.youtube.com/channel/UC9Ng0Pf0hRQghvZQde8aGXg',
+    linkedin: 'https://www.linkedin.com/company/esgwd',
+    line: 'https://line.me/ti/g2/WMHkOVxPfVW6OdtUG6fBnnELHPHsmec9F2k-5Q?utm_source=invitation&utm_medium=link_copy&utm_campaign=default',
+    podcast: 'https://podcasts.apple.com/us/podcast/%E8%89%AF%E5%96%84%E5%85%AC%E6%B0%91%E5%9C%8B/id1610299276'
+  },
   about_us_members: {
     board: [
       { name: '陳春山', role: '董事長', desc: '國立臺北科技大學智慧財產權研究所專任教授，長期深耕公司治理、數位轉型及 ESG 永續倡議。', avatar: '/images/avatars/陳春山.jpg' },

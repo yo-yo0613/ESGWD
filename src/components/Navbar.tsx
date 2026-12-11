@@ -164,6 +164,8 @@ export default function Navbar({ activeSection }: NavbarProps) {
           <div className="lg:hidden flex items-center space-x-4 shrink-0">
             <button 
               onClick={() => setIsOpen(!isOpen)}
+              aria-label={isOpen ? '關閉導覽選單' : '開啟導覽選單'}
+              aria-expanded={isOpen}
               className={`transition-colors duration-300 ${
                 showSolidNav ? 'text-slate-700 hover:text-brand-orange' : 'text-white hover:text-brand-orange'
               }`}

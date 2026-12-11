@@ -52,7 +52,8 @@ import {
   PlusCircle,
   BarChart3,
   TrendingUp,
-  Users
+  Users,
+  Share2
 } from 'lucide-react';
 import {
   ResponsiveContainer,
@@ -98,7 +99,7 @@ export default function AdminPanel() {
   const [aboutMembers, setAboutMembers] = useState<AboutUsMembers>({ board: [], directors: [], honorary: [], team: [] });
   const [isLoggedIn, setIsLoggedIn] = useState(false);
   const [activeTab, setActiveTab] = useState<
-    'dashboard' | 'bento' | 'hero' | 'projects' | 'news' | 'partners' | 'ebook_donation' | 'analytics' | 'settings' | 'about_us'
+    'dashboard' | 'bento' | 'hero' | 'projects' | 'news' | 'partners' | 'ebook_donation' | 'analytics' | 'social' | 'settings' | 'about_us'
   >('dashboard');
   
   const [visitorLogs, setVisitorLogs] = useState<VisitorLog[]>([]);
@@ -132,6 +133,24 @@ export default function AdminPanel() {
   const [winnersList, setWinnersList] = useState<AwardWinnerData[]>([]);
   const [bookCta, setBookCta] = useState<BookCtaData | null>(null);
   const [donationPlans, setDonationPlans] = useState<DonationPlanData[]>([]);
+
+  interface SocialLinksData {
+    facebook: string;
+    instagram: string;
+    youtube: string;
+    linkedin: string;
+    line: string;
+    podcast: string;
+  }
+
+  const [socialLinks, setSocialLinks] = useState<SocialLinksData>({
+    facebook: '',
+    instagram: '',
+    youtube: '',
+    linkedin: '',
+    line: '',
+    podcast: ''
+  });
 
   // Project Pages Option A CMS States
   const [futureAcademyPage, setFutureAcademyPage] = useState<FutureAcademyPageData>(initialFutureAcademyPage);
@@ -324,6 +343,9 @@ export default function AdminPanel() {
 
     const members = await loadConfig<AboutUsMembers>('about_us_members');
     if (members) setAboutMembers(members);
+
+    const links = await loadConfig<SocialLinksData>('social_links');
+    if (links) setSocialLinks(links);
   };
 
   const fetchVisitorLogs = async () => {
@@ -816,6 +838,10 @@ export default function AdminPanel() {
       const updated = heroSlides.filter((_, i) => i !== index);
       setHeroSlides(updated);
     }
+  };
+
+  const updateSocialLinksField = (field: keyof SocialLinksData, value: string) => {
+    setSocialLinks(prev => ({ ...prev, [field]: value }));
   };
 
   const updateProjectField = (index: number, field: keyof ProjectData, value: any) => {
@@ -1379,6 +1405,16 @@ export default function AdminPanel() {
             </button>
 
             <button
+              onClick={() => setActiveTab('social')}
+              className={`w-full flex items-center space-x-3 px-4 py-2.5 rounded-xl text-xs font-semibold tracking-wide transition-all duration-300 ${
+                activeTab === 'social' ? 'bg-blue-600 text-white shadow-md' : 'text-white/70 hover:text-white hover:bg-white/5'
+              }`}
+            >
+              <Share2 className="w-4 h-4 text-purple-400" />
+              <span>社群連結設定</span>
+            </button>
+
+            <button
               onClick={() => setActiveTab('settings')}
               className={`w-full flex items-center space-x-3 px-4 py-2.5 rounded-xl text-xs font-semibold tracking-wide transition-all duration-300 ${
                 activeTab === 'settings' ? 'bg-blue-600 text-white shadow-md' : 'text-white/70 hover:text-white hover:bg-white/5'
@@ -1422,6 +1458,7 @@ export default function AdminPanel() {
               {activeTab === 'partners' && '贊助商牆與金恆獎管理 (Partners & Awards CMS)'}
               {activeTab === 'ebook_donation' && '電子書與捐款管理 (Ebook & Donations)'}
               {activeTab === 'analytics' && '流量數據分析 (Traffic Analytics)'}
+              {activeTab === 'social' && '社群官方連結設定 (Social Links CMS)'}
               {activeTab === 'settings' && '系統基本設定 (Settings)'}
             </h1>
             <span className="text-[11px] text-slate-400 tracking-wide mt-1.5 block">
@@ -1822,13 +1859,21 @@ export default function AdminPanel() {
                           <div className="grid grid-cols-2 gap-4">
                             <div className="space-y-1">
                               <label className="text-xs font-bold text-slate-600">點擊跳轉連結 (Link)</label>
-                              <input
-                                type="text"
+                              <select
                                 value={slide.link || ''}
                                 onChange={(e) => updateSlideField(idx, 'link', e.target.value)}
-                                placeholder="例：/projects/future-academy 或 /#news"
-                                className="w-full px-3 py-2 rounded-xl border border-slate-200 text-xs focus:ring-1 focus:ring-blue-500 focus:outline-none"
-                              />
+                                className="w-full px-3 py-2 rounded-xl border border-slate-200 text-xs focus:ring-1 focus:ring-blue-500 focus:outline-none bg-white"
+                              >
+                                <option value="">(自動偵測對應 / 無)</option>
+                                <option value="/projects/future-academy">未來學院專頁 (/projects/future-academy)</option>
+                                <option value="/projects/concert">年度音樂會專頁 (/projects/concert)</option>
+                                <option value="/projects/golden-constant">金恆獎專頁 (/projects/golden-constant)</option>
+                                <option value="/projects/goodness-literacy">良善素養專頁 (/projects/goodness-literacy)</option>
+                                <option value="/#news">首頁最新消息 (/#news)</option>
+                                <option value="/#projects">首頁服務專案 (/#projects)</option>
+                                <option value="/#donate">首頁認捐支持 (/#donate)</option>
+                                <option value="/#publications">首頁出版品 (/#publications)</option>
+                              </select>
                             </div>
                             <div className="space-y-1">
                               <label className="text-xs font-bold text-slate-600">點綴代表色 (Theme Color)</label>
@@ -3956,6 +4001,104 @@ export default function AdminPanel() {
                   className="px-6 py-2.5 rounded-xl bg-pink-600 hover:bg-pink-700 text-white font-extrabold text-xs shadow-md transition-all duration-300"
                 >
                   發布並儲存至 Supabase
+                </button>
+              </div>
+            </div>
+          )}
+
+          {/* 9. SOCIAL LINKS VIEW */}
+          {activeTab === 'social' && (
+            <div className="space-y-8 animate-fade-in max-w-2xl mx-auto my-6">
+              <div className="bg-white rounded-2xl border border-slate-200 p-8 shadow-sm space-y-6">
+                <h3 className="text-sm font-extrabold text-slate-800 tracking-wide border-b border-slate-100 pb-3 flex items-center space-x-2">
+                  <Share2 className="w-4 h-4 text-purple-500" />
+                  <span>官方社群與平台連結設定</span>
+                </h3>
+                <p className="text-xs text-slate-400 leading-relaxed">
+                  在此設定前台「頁尾（Footer）」及「社群動態（Social Feed）」中所連結的官方社群帳號網址。
+                </p>
+
+                <div className="space-y-4">
+                  <div className="space-y-2">
+                    <label className="text-xs font-bold text-slate-600 block">Facebook 粉絲專頁網址</label>
+                    <input
+                      type="url"
+                      value={socialLinks.facebook}
+                      onChange={(e) => updateSocialLinksField('facebook', e.target.value)}
+                      placeholder="https://www.facebook.com/..."
+                      className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500"
+                    />
+                  </div>
+
+                  <div className="space-y-2">
+                    <label className="text-xs font-bold text-slate-600 block">Instagram 官方帳號網址</label>
+                    <input
+                      type="url"
+                      value={socialLinks.instagram}
+                      onChange={(e) => updateSocialLinksField('instagram', e.target.value)}
+                      placeholder="https://www.instagram.com/..."
+                      className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500"
+                    />
+                  </div>
+
+                  <div className="space-y-2">
+                    <label className="text-xs font-bold text-slate-600 block">YouTube 頻道網址</label>
+                    <input
+                      type="url"
+                      value={socialLinks.youtube}
+                      onChange={(e) => updateSocialLinksField('youtube', e.target.value)}
+                      placeholder="https://www.youtube.com/..."
+                      className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500"
+                    />
+                  </div>
+
+                  <div className="space-y-2">
+                    <label className="text-xs font-bold text-slate-600 block">LinkedIn 公司專頁網址</label>
+                    <input
+                      type="url"
+                      value={socialLinks.linkedin}
+                      onChange={(e) => updateSocialLinksField('linkedin', e.target.value)}
+                      placeholder="https://www.linkedin.com/company/..."
+                      className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500"
+                    />
+                  </div>
+
+                  <div className="space-y-2">
+                    <label className="text-xs font-bold text-slate-600 block">LINE 社群邀請網址</label>
+                    <input
+                      type="url"
+                      value={socialLinks.line}
+                      onChange={(e) => updateSocialLinksField('line', e.target.value)}
+                      placeholder="https://line.me/ti/g2/..."
+                      className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500"
+                    />
+                  </div>
+
+                  <div className="space-y-2">
+                    <label className="text-xs font-bold text-slate-600 block">Apple Podcast 頻道網址</label>
+                    <input
+                      type="url"
+                      value={socialLinks.podcast}
+                      onChange={(e) => updateSocialLinksField('podcast', e.target.value)}
+                      placeholder="https://podcasts.apple.com/..."
+                      className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500"
+                    />
+                  </div>
+                </div>
+
+                <button
+                  type="button"
+                  onClick={async () => {
+                    try {
+                      await saveConfig('social_links', socialLinks);
+                      alert('✨ 社群連結設定已成功發布並同步至雲端資料庫！');
+                    } catch (e) {
+                      alert('發布失敗，請檢查資料庫連線');
+                    }
+                  }}
+                  className="px-6 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-extrabold text-xs shadow-md transition-all duration-300"
+                >
+                  發布並儲存社群連結
                 </button>
               </div>
             </div>

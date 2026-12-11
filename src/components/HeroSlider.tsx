@@ -152,15 +152,25 @@ export default function HeroSlider({ onCtaClick }: HeroSliderProps) {
             <div className="pt-4">
               <button
                 onClick={() => {
-                  if (currentSlide.link) {
-                    if (currentSlide.link.startsWith('/#') || currentSlide.link.startsWith('#')) {
-                      const sectionId = currentSlide.link.replace('/#', '').replace('#', '');
-                      onCtaClick(sectionId);
+                  let targetLink = currentSlide.link;
+                  if (!targetLink) {
+                    const title = currentSlide.title || '';
+                    if (title.includes('未來學院')) {
+                      targetLink = '/projects/future-academy';
+                    } else if (title.includes('音樂會')) {
+                      targetLink = '/projects/concert';
+                    } else if (title.includes('AI') || title.includes('創作競賽') || title.includes('最新消息')) {
+                      targetLink = '/#news';
                     } else {
-                      navigate(currentSlide.link);
+                      targetLink = '/#projects';
                     }
+                  }
+
+                  if (targetLink.startsWith('/#') || targetLink.startsWith('#')) {
+                    const sectionId = targetLink.replace('/#', '').replace('#', '');
+                    onCtaClick(sectionId);
                   } else {
-                    onCtaClick('projects');
+                    navigate(targetLink);
                   }
                 }}
                 className="px-8 py-4 rounded-xl font-heading font-semibold text-white tracking-wide shadow-lg group flex items-center space-x-2 hover:scale-105 active:scale-95 transition-all duration-300"
